@@ -12,8 +12,25 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+  //face
+  rotate(.39);
+  fill (255, 195, 196);
+  ellipse (260, 85, 50, 90); //head
+  rotate(-.39);
+  fill (255,255,255);
+  strokeWeight (2)
+  ellipse (202, 160, 14, 16); //left eye
+  rotate (.39);
+  ellipse (272, 75, 14, 16); //right eye
+  rotate(-.39);
+  strokeWeight (3);
+  point (200, 162); //left pupil
+  point (222, 175); //right pupil
 
-  
+  //extra facial features
+  rotate (.42);
+  fill (98, 52, 62)
+  arc (263, 90, 25, 33, radians (0), radians (170))
 
 }
 
