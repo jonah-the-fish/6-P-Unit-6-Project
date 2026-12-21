@@ -29,8 +29,17 @@ void draw(){
 
   //extra facial features
   rotate (.42);
-  fill (98, 52, 62)
-  arc (263, 90, 25, 33, radians (0), radians (170))
+  fill (255, 195, 196);
+  strokeWeight (5);
+  stroke (108, 48, 56);
+  arc (263, 90, 25, 33, radians (0), radians (170));
+  rotate (-.42);
+  strokeWeight (1);
+  stroke (0, 0, 0)
+  line (202, 186, 213, 165);
+  line (202, 186, 200, 180);
+  line (202, 186, 215, 180);
+
 
 }
 
