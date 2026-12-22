@@ -12,34 +12,54 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+  //body
+  fill (100, 109, 108)
+  quad (218, 209, 223, 240, 250, 227, 225, 185)
+  
+  
   //face
   rotate(.39);
   fill (255, 195, 196);
   ellipse (260, 85, 50, 90); //head
   rotate(-.39);
+
   fill (255,255,255);
   strokeWeight (2)
   ellipse (202, 160, 14, 16); //left eye
   rotate (.39);
   ellipse (272, 75, 14, 16); //right eye
   rotate(-.39);
+
   strokeWeight (3);
   point (200, 162); //left pupil
   point (222, 175); //right pupil
+
 
   //extra facial features
   rotate (.42);
   fill (255, 195, 196);
   strokeWeight (5);
   stroke (108, 48, 56);
-  arc (263, 90, 25, 33, radians (0), radians (170));
+  arc (263, 90, 25, 33, radians (0), radians (170)); //lips
   rotate (-.42);
+
   strokeWeight (1);
   stroke (0, 0, 0)
-  line (202, 186, 213, 165);
-  line (202, 186, 200, 180);
-  line (202, 186, 215, 180);
+  line (202, 186, 213, 165); //nose1
+  line (202, 186, 200, 180); //nose2
+  line (202, 186, 215, 180); //nose3
 
+  strokeWeight (2);
+  line (229, 167, 231, 165); //reyelash1
+  line (229, 170, 233, 167); //reyelash2
+  line (230, 173, 234, 170); //reyelash3
+  line (198, 151, 199, 149); //leyelash1
+  line (201, 152, 201, 147); //leyelash2
+
+  strokeWeight (1);
+  noFill();
+  arc (204, 154, 20, 20, radians (230), radians (350)); //lefteyebrow
+  arc (229, 165, 20, 25, radians (210), radians (310)); //righteyebrow
 
 }
 
