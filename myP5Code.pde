@@ -13,11 +13,28 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
   //body
-  fill (100, 109, 108)
-  quad (218, 209, 223, 240, 250, 227, 225, 185)
+
+  fill (100, 109, 108);
+  noStroke ();
+  quad (218, 209, 223, 240, 250, 227, 225, 185); //neck
+  strokeWeight (1);
+  stroke (0, 0, 0);
+  line(218, 209, 223, 240);
+  line (250, 227, 225, 185);
+  noStroke ();
+  quad (237, 233, 297, 151, 312, 156, 266, 306);
+  stroke (0, 0, 0);
+  line (312, 156, 266, 306);
+  line (237, 233, 297, 151);
+  noStroke ();
+  quad (101, 182, 95, 204, 176, 269, 229, 242);
+  quad (264, 305, 186, 316, 178, 267, 244, 230);
+
   
   
   //face
+  strokeWeight (1)
+  stroke (0, 0, 0)
   rotate(.39);
   fill (255, 195, 196);
   ellipse (260, 85, 50, 90); //head
